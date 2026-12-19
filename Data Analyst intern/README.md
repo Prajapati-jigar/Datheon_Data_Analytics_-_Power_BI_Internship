@@ -29,13 +29,6 @@ The projects focus on data cleaning, data analysis, business intelligence, data 
 - Designed KPI cards, charts, and filters.
 - Analyzed business performance and key metrics.
 
-### 4. Corporate Financial Performance & Variance Analysis
-
-- Analyzed corporate financial performance.
-- Studied financial metrics and business trends.
-- Performed variance analysis.
-- Created financial reports and visualizations.
-
 ## Tools & Technologies
 
 - Python
@@ -68,7 +61,6 @@ Datheon_Data_Analytics_&_Power_BI_Internship/
 ├── Superstore_Sales_EDA/
 ├── Customer_Cohort_Churn_Analytics/
 ├── PowerBI_Executive_Dashboard/
-├── Corporate_Financial_Performance/
 │
 └── README.md
 ```
