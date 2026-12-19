@@ -1,0 +1,7 @@
+Tenure_Cohort,Total_Customers,Retained_Customers,Churned_Customers,Retention_Rate_%,Churn_Rate_%
+0-12 Months,2186,1149,1037,52.56,47.44
+13-24 Months,1024,730,294,71.29,28.71
+25-36 Months,832,652,180,78.37,21.63
+37-48 Months,762,617,145,80.97,19.03
+49-60 Months,832,712,120,85.58,14.42
+61-72 Months,1407,1314,93,93.39,6.61

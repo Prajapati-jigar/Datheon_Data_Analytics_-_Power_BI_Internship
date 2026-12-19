@@ -1,0 +1,4 @@
+InternetService,Total_Customers,Churned_Customers,Avg_Monthly_Charges,Avg_Tenure,Retained_Customers,Churn_Rate_%,Retention_Rate_%
+Fiber optic,3096,1297,91.5,32.92,1799,41.89,58.11
+DSL,2421,459,58.1,32.82,1962,18.96,81.04
+No,1526,113,21.08,30.55,1413,7.4,92.6

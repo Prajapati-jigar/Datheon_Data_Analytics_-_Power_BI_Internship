@@ -1,0 +1,5 @@
+PaymentMethod,Total_Customers,Churned_Customers,Avg_Monthly_Charges,Avg_Tenure,Retained_Customers,Churn_Rate_%,Retention_Rate_%
+Electronic check,2365,1071,76.26,25.17,1294,45.29,54.71
+Mailed check,1612,308,43.92,21.83,1304,19.11,80.89
+Bank transfer (automatic),1544,258,67.19,43.66,1286,16.71,83.29
+Credit card (automatic),1522,232,66.51,43.27,1290,15.24,84.76

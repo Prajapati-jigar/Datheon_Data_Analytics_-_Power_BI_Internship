@@ -1,0 +1,16 @@
+InternetService,TechSupport,Contract,Total_Customers,Churned_Customers,Churn_Rate_%,Risk_Level
+Fiber optic,No,Month-to-month,1796,1033,57.52,High Risk
+Fiber optic,Yes,Month-to-month,332,129,38.86,High Risk
+DSL,No,Month-to-month,884,317,35.86,High Risk
+DSL,Yes,Month-to-month,339,77,22.71,Lower Risk
+Fiber optic,Yes,One year,226,46,20.35,Lower Risk
+No,No internet service,Month-to-month,524,99,18.89,Lower Risk
+Fiber optic,No,One year,313,58,18.53,Lower Risk
+DSL,No,One year,244,24,9.84,Lower Risk
+DSL,Yes,One year,326,29,8.9,Lower Risk
+Fiber optic,No,Two year,121,10,8.26,Lower Risk
+Fiber optic,Yes,Two year,308,21,6.82,Lower Risk
+DSL,No,Two year,115,4,3.48,Lower Risk
+No,No internet service,One year,364,9,2.47,Lower Risk
+DSL,Yes,Two year,513,8,1.56,Lower Risk
+No,No internet service,Two year,638,5,0.78,Lower Risk

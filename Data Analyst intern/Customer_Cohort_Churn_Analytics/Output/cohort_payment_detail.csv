@@ -1,0 +1,25 @@
+Tenure_Cohort,PaymentMethod,Total_Customers,Retained_Customers,Retention_Rate_%
+0-12 Months,Bank transfer (automatic),229,126,55.02
+0-12 Months,Credit card (automatic),225,144,64.0
+0-12 Months,Electronic check,978,372,38.04
+0-12 Months,Mailed check,754,507,67.24
+13-24 Months,Bank transfer (automatic),177,138,77.97
+13-24 Months,Credit card (automatic),181,139,76.8
+13-24 Months,Electronic check,380,196,51.58
+13-24 Months,Mailed check,286,257,89.86
+25-36 Months,Bank transfer (automatic),182,153,84.07
+25-36 Months,Credit card (automatic),188,159,84.57
+25-36 Months,Electronic check,284,179,63.03
+25-36 Months,Mailed check,178,161,90.45
+37-48 Months,Bank transfer (automatic),194,163,84.02
+37-48 Months,Credit card (automatic),191,160,83.77
+37-48 Months,Electronic check,236,165,69.92
+37-48 Months,Mailed check,141,129,91.49
+49-60 Months,Bank transfer (automatic),239,205,85.77
+49-60 Months,Credit card (automatic),225,206,91.56
+49-60 Months,Electronic check,247,182,73.68
+49-60 Months,Mailed check,121,119,98.35
+61-72 Months,Bank transfer (automatic),523,501,95.79
+61-72 Months,Credit card (automatic),512,482,94.14
+61-72 Months,Electronic check,240,200,83.33
+61-72 Months,Mailed check,132,131,99.24
